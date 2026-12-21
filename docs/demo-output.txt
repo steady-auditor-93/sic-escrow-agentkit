@@ -1,0 +1,18 @@
+SIC local Anvil demo — reproduction note
+
+No real-demo output transcript is attached to this submission.
+
+The demo script is included at examples/anvil-demo.mjs. It runs a poster and
+a worker through a 5 USDC settlement against the real sic-escrow-mcp server
+and the upstream contracts on a fresh local Anvil chain (chain ID 31337
+only), and it contains five settlement assertions:
+
+1. The task reaches the accepted state.
+2. Poster balance decreases by 5.000000 USDC.
+3. Worker balance increases by 4.975000 USDC.
+4. Treasury balance increases by 0.025000 USDC.
+5. The escrow contract returns to its starting USDC balance.
+
+Full reproduction steps (pinned upstream commit, local deployment, required
+environment variables, and the npm run demo command) are documented in
+docs/verification-summary.md and in the README's "Local Anvil demo" section.
